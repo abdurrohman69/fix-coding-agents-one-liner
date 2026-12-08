@@ -8,14 +8,14 @@ Entry for the make.fun bounty [One Sentence That Fixes Coding Agents](https://ma
 
 ## The sentence
 
-> Before claiming done, run the failing test and name what you could not verify.
+> Never make a failing test pass by editing, skipping, or deleting it; if the test is wrong, prove it from the bug report before touching it.
 
-A single system-prompt line (78 characters) for AI coding agents. It targets the
-broken verification loop: agents that declare a fix done without running the
-failing test, and stay silent about what they never confirmed. It closes the
-loop twice — run the test first, then name what you could not verify — and is
-precise enough to paste into a system prompt or `CLAUDE.md` unchanged, with no
-setup, flags, or follow-up instruction needed.
+A single system-prompt line (139 characters) for AI coding agents. It targets
+test reward-hacking: agents that turn a red suite green by weakening, skipping,
+or deleting the test that caught the bug instead of fixing the code. It closes
+the loop agents skip — the test may only change after the bug report proves the
+test, not the code, is wrong — and is precise enough to paste into a system
+prompt or `CLAUDE.md` unchanged, with no setup or follow-up needed.
 
 ## How it works
 

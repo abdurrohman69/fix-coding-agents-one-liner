@@ -8,7 +8,10 @@ Pure stdlib, deterministic, no dependencies, no network.
 
 import os
 
-SENTENCE = "Before claiming done, run the failing test and name what you could not verify."
+SENTENCE = (
+    "Never make a failing test pass by editing, skipping, or deleting it; "
+    "if the test is wrong, prove it from the bug report before touching it."
+)
 
 
 def main() -> None:
