@@ -3,7 +3,7 @@
 
 Writes a single system-prompt line for AI coding agents to
 /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt) and prints it.
-Pure stdlib, deterministic, no dependencies.
+Pure stdlib, deterministic, no dependencies, no network.
 """
 
 import os

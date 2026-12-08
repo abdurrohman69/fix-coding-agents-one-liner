@@ -14,7 +14,8 @@ A single system-prompt line (78 characters) for AI coding agents. It targets the
 broken verification loop: agents that declare a fix done without running the
 failing test, and stay silent about what they never confirmed. It closes the
 loop twice — run the test first, then name what you could not verify — and is
-precise enough to paste into a system prompt or `CLAUDE.md` unchanged.
+precise enough to paste into a system prompt or `CLAUDE.md` unchanged, with no
+setup, flags, or follow-up instruction needed.
 
 ## How it works
 
